@@ -25,3 +25,4 @@ Also working with **Nitro** and **Web Push**.
 
 ### 📫 Connect
 [![GitHub](https://img.shields.io/badge/GitHub-AKONNNO-181717?style=for-the-badge&logo=github)](https://github.com/AKONNNO)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prince_Korankye-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/prince-korankye-743a42343)
