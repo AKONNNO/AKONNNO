@@ -18,9 +18,10 @@ Also working with **Nitro** and **Web Push**.
 ### 🚀 Projects
 | Project | About |
 |---|---|
-| **PartyPal** | Add a one-line description |
-| **Roomigo** | Add a one-line description |
-| **Shuttle Tracker** | Add a one-line description |
+| 🎉 **PartyPal** | Helps people discover upcoming events and book them |
+| 🚌 **Shuttle Tracker** | Lets students see the live location and status of campus shuttles |
+| 🏠 **Roomigo** | Helps students book hostels |
+| 💰 **Expense Tracker** | Helps users understand their spending and work towards financial freedom |
 
 ### 📫 Connect
 [![GitHub](https://img.shields.io/badge/GitHub-AKONNNO-181717?style=for-the-badge&logo=github)](https://github.com/AKONNNO)
